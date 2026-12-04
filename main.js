@@ -124,7 +124,3 @@ for (const control of screens) {
   });
 }
 
-
-if (["127.0.0.1", "localhost", "[::1]"].includes(location.hostname) || location.protocol === "file:") {
-  for (const link of document.querySelectorAll("[data-local-cv]")) link.hidden = false;
-}
