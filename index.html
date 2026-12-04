@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#192e22"><meta name="description" content="Sayyed Taha’s work in full-stack development, AI research and CRM automation.">
+  <title>Sayyed Taha — Software, AI &amp; Automation</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="main.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="mast">
+  <header class="wrap"><a class="brand" href="#top"><b>ST</b>Sayyed Taha</a>
+    <nav aria-label="Main navigation"><a href="#about">About me</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a></nav>
+    <a class="cv" href="mailto:sayyedtaha02@gmail.com">Contact</a></header>
+  <main id="main" class="hero wrap">
+    <div class="hero-copy"><p class="kicker">Full-stack developer · Rawalpindi, Pakistan</p>
+      <h1>Sayyed<br><em>Taha.</em></h1>
+      <p class="lead">I build tools that help analysts trace security incidents, researchers compare MRI scans, and teams automate the work between their apps.</p>
+      <div class="actions"><a class="button" href="#work">Explore projects</a><a class="under" href="mailto:sayyedtaha02@gmail.com">Get in touch</a></div>
+    </div>
+    <div class="terrain" aria-hidden="true"><canvas id="terrain"></canvas></div>
+  </main>
+  <div class="hero-foot wrap"><span>Software engineering &amp; applied AI</span><div><a href="https://github.com/sayyedcoding">GitHub</a><a href="https://www.linkedin.com/in/sayyed-taha-3a3647281">LinkedIn</a></div></div>
+</div>
+<div class="wrap">
+<section class="chapter about" id="about"><div><p class="kicker">Profile</p><h2>About me</h2></div>
+  <div class="about-body"><p class="statement">I’m a developer from Rawalpindi studying computer science at Bahria University in Islamabad.</p>
+  <p>I started with web and database work, including a Shopify storefront and a facial-recognition attendance tool. For my final-year project, I worked with Muhammad Aadil Masud on IncidentCTRL. Building its analyst console led me deeper into a research question I still work on. When can a security team trust a model’s alerts?</p>
+  <p>At Techify Core, my focus has been more practical. I work on connecting CRM and task-management tools and automating recurring steps. I also mentor students and run web technology workshops as a Microsoft Learn Student Ambassador.</p>
+  <dl class="facts"><div><dt>Education</dt><dd>BS Computer Science</dd></div><div><dt>Expected graduation</dt><dd>February 2027</dd></div><div><dt>Languages</dt><dd>English &amp; Urdu</dd></div></dl></div>
+</section>
+<section class="chapter" id="work"><div class="heading"><div><p class="kicker">Project case studies</p><h2>Selected work</h2></div><a class="under" href="#archive">Browse the project archive</a></div>
+<article id="incidentctrl" class="case incident"><div class="case-copy"><p class="kicker">Final-year project / Cybersecurity</p><h3>IncidentCTRL</h3><p>How does an analyst get from a blocked request to evidence they can review? Our prototype follows the request through detection, investigation and a controlled response replay.</p><p>Originally called Sentinel AI, the project combines detection models, a React console and a FastAPI backend. The dashboard brings findings, response history and recovery checks into one investigation.</p>
+<ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li></ul><a class="under" href="#research">Explore the research</a></div>
+<figure><video controls playsinline preload="none" width="1920" height="1080" poster="assets/incidentctrl.jpg" aria-label="IncidentCTRL project walkthrough"><source src="assets/incidentctrl-demo.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="assets/incidentctrl-en.vtt"></video>
+<figcaption>Project walkthrough · 1 min 58 sec · English captions</figcaption><details><summary>Music credit</summary><p>“Happy Beats / Business Moves” (Vol. 1) by <a href="https://ende.app/en">Sascha Ende</a>, shortened and mixed under narration. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></details></figure></article>
+<article id="neurovision" class="case neuro"><div class="case-copy"><p class="kicker">Applied AI / Medical imaging</p><h3>NeuroVision AI</h3><p>A research workspace for comparing brain MRI slices with model-generated segmentation overlays.</p><p>Researchers upload paired FLAIR and T1ce volumes, review slices side by side, then export a PDF of the analysis. Panning, zooming or changing slices keeps both views aligned.</p>
+<ul class="tags"><li>Django</li><li>Swin-Tiny U-Net</li><li>Python</li></ul></div>
+<figure class="viewer"><div class="viewer-controls" aria-label="NeuroVision screenshots" role="group"><button data-screen="neurovision.png" aria-pressed="true">Overview</button><button data-screen="upload-desktop.png" aria-pressed="false">Upload</button><button data-screen="research-desktop.png" aria-pressed="false">Model insights</button></div>
+<a id="screen-link" href="assets/neurovision.png"><img id="screen" src="assets/neurovision.png" alt="NeuroVision MRI research workspace overview" width="1440" height="1100"></a><figcaption id="screen-caption" aria-live="polite">Overview · Open image for full size</figcaption></figure></article>
+</section>
+<section id="archive" class="chapter"><div class="heading"><div><p class="kicker">Software &amp; experiments</p><h2>Project archive</h2></div></div>
+<div class="filters" role="group" aria-label="Filter project archive" hidden><button data-filter="all" aria-pressed="true">All projects</button><button data-filter="web" aria-pressed="false">Web &amp; mobile</button><button data-filter="ai" aria-pressed="false">AI &amp; data</button><button data-filter="systems" aria-pressed="false">Systems</button></div><p class="visually-hidden" id="results" aria-live="polite"></p>
+<div class="archive-list">
+<article data-category="web ai"><div><p class="kicker">Air quality & forecasting</p><h3>AeroSense</h3></div><p>A dashboard that pairs live air-quality readings with machine-learning forecasts. React presents the environmental data across desktop and mobile screens, backed by Django and Python.</p><small>React / Django</small></article>
+<article data-category="web"><div><p class="kicker">Publishing platform</p><h3>BlogSphere</h3></div><p>A blogging platform with authenticated accounts, editable posts and reader comments. SQLite stores the content, and Django handles publishing and account access.</p><small>Django / SQLite</small></article>
+<article data-category="ai"><div><p class="kicker">Computer vision</p><h3>Smart Attendance</h3></div><p>A face-recognition attendance system. OpenCV processes camera input, and a Flask interface displays the attendance log as people are recognized.</p><small>OpenCV / Flask</small></article>
+<article data-category="web"><div><p class="kicker">E-commerce storefront</p><h3>Hajras Legacy</h3></div><p>A custom Shopify storefront built as freelance work. The project covered responsive product pages, payments and the tools for managing a product catalog.</p><small>Shopify / UI design</small></article>
+<article data-category="ai systems"><div><p class="kicker">Trading automation</p><h3>Algo Trading Bots</h3></div><p>Python-based market analysis and MQL5 signal generation for MetaTrader 5, using Smart Money Concepts to identify liquidity in price data.</p><small>MQL5 / Python</small></article>
+<article data-category="systems"><div><p class="kicker">Concurrent programming</p><h3>Traffic Simulation</h3></div><p>A traffic-flow simulator written in C. Threads represent concurrent activity, while semaphores coordinate access to shared resources.</p><small>C / Semaphores</small></article>
+<article data-category="web"><div><p class="kicker">Mobile application review</p><h3>KhanaXpress</h3></div><p>A review of a food delivery app spanning customer, chef and delivery workflows. I documented issues in navigation, search, checkout and list performance across the React Native app.</p><small>React Native / Expo</small></article>
+<article data-category="systems"><div><p class="kicker">Service-health monitoring</p><h3>Sentinel Enterprise</h3></div><p>An independent monitoring prototype that combines staging HTTP observations with transaction checks. The console reports service health, latency and evidence behind each finding.</p><small>Python / SQLite</small></article>
+</div></section></div>
+<section id="experience" class="career"><div class="wrap chapter"><p class="kicker">Professional background</p><h2>Experience</h2>
+<div class="job"><div><p class="kicker">CRM integration &amp; automation</p><h3>Techify Core</h3><p>I worked on CRM integrations and workflow automation across HubSpot, ClickUp, n8n, Zapier and Make.com.</p></div>
+<dl class="stack"><div><dt>CRM</dt><dd>HubSpot</dd></div><div><dt>Task management</dt><dd>ClickUp</dd></div><div><dt>Automation platforms</dt><dd>n8n, Zapier, Make.com</dd></div></dl></div>
+<div class="timeline"><article><small>Started July 2025</small><h3>Arch Technologies</h3><b>Full Stack Web Developer</b><p>Built client applications with PHP and Python, designed SQL database schemas and automated development tasks.</p></article><article><small>Aug 2024 – Jul 2025</small><h3>The Youth Trust</h3><b>Vice President</b><p>Led community outreach, coordinated events and mentored team members.</p></article><article><small>Oct – Dec 2023</small><h3>Freelance development</h3><b>Web &amp; database projects</b><p>Built a Shopify store and a facial-recognition attendance system, and customized WordPress sites.</p></article></div></div></section>
+<div class="wrap"><section id="research" class="chapter"><p class="kicker">Thesis &amp; independent work</p><h2>Research notes</h2>
+<div class="papers"><article><p class="kicker">Final-year thesis &amp; manuscript</p><h3>Machine learning for intrusion detection</h3><p>For IncidentCTRL, I studied supervised and unsupervised detection on network traffic. My evaluation included cross-dataset tests, checks for label leakage and explanations of model decisions.</p><p>The practical question was whether a finding in the console could be traced back to the evidence behind it.</p></article>
+<article><p class="kicker">Independent botnet study</p><h3>When a high score misses the alert</h3><p>I compared model rankings and alert thresholds across IoT-23 captures. In seven retrospective cases, average precision reached at least 0.95, yet the chosen threshold missed every labeled positive in those cases.</p><dl class="metrics"><div><dd>14</dd><dt>captures reviewed</dt></div><div><dd>22,645</dd><dt>traffic windows</dt></div></dl></article></div></section>
+<section class="chapter toolkit"><div><p class="kicker">Technical skills</p><h2>My toolkit</h2></div><dl class="stack"><div><dt>Interfaces</dt><dd>React, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap</dd></div><div><dt>Backends &amp; data</dt><dd>Python, Django, Flask, FastAPI, Node.js, PHP, SQL</dd></div><div><dt>Research &amp; systems</dt><dd>Machine learning, OpenCV, C, C++, MQL5</dd></div><div><dt>Delivery &amp; testing</dt><dd>Git, GitHub, REST APIs, Postman</dd></div></dl></section></div>
+<footer><div class="wrap"><p class="kicker">Contact</p><h2>Get in touch.</h2><a class="email" href="mailto:sayyedtaha02@gmail.com">sayyedtaha02@gmail.com</a><div class="footer-nav"><a href="https://github.com/sayyedcoding">GitHub</a><a href="https://www.linkedin.com/in/sayyed-taha-3a3647281">LinkedIn</a><a data-local-cv hidden href="Sayyed-Taha-CV.pdf" download>CV (PDF)</a><a data-local-cv hidden href="Sayyed-Taha-CV.docx" download>CV (Word)</a><a href="#top">Back to top</a></div></div></footer>
+</body></html>

@@ -1,0 +1,156 @@
+WEBVTT
+
+1
+00:00:00.533 --> 00:00:02.303
+A blocked request is one clue.
+
+2
+00:00:02.338 --> 00:00:04.542
+Here’s how IncidentCTRL traces it.
+
+3
+00:00:05.555 --> 00:00:08.874
+Operators sign in with
+multi-factor authentication.
+
+4
+00:00:08.909 --> 00:00:12.322
+The overview brings recent
+findings, detection activity,
+
+5
+00:00:12.357 --> 00:00:14.486
+and sensor health into one workspace.
+
+6
+00:00:16.555 --> 00:00:19.794
+In the demo lab, I select
+the cross-site scripting test
+
+7
+00:00:19.829 --> 00:00:21.215
+and send one request.
+
+8
+00:00:21.250 --> 00:00:24.484
+The web application firewall returns a 403.
+
+9
+00:00:24.519 --> 00:00:28.229
+When the audit event arrives, the
+lab links it to the same request
+
+10
+00:00:28.264 --> 00:00:30.195
+and shows which rule family matched.
+
+11
+00:00:36.555 --> 00:00:39.729
+Back in the dashboard, I open
+another recorded finding.
+
+12
+00:00:39.764 --> 00:00:42.303
+The drawer shows the
+detector, affected asset,
+
+13
+00:00:42.337 --> 00:00:44.422
+severity, and supporting evidence.
+
+14
+00:00:44.457 --> 00:00:47.356
+Analytics groups the
+retained findings by family.
+
+15
+00:00:49.433 --> 00:00:53.468
+Layer one classifies network
+flows using labelled examples.
+
+16
+00:00:53.503 --> 00:00:55.635
+Layer two scores unusual behaviour.
+
+17
+00:00:55.670 --> 00:00:59.722
+Layer three combines those anomaly
+signals into an attack score.
+
+18
+00:00:59.757 --> 00:01:02.144
+These scores describe
+a completed connection.
+
+19
+00:01:02.179 --> 00:01:05.642
+Here, the request shares a connection
+and scoring is still pending.
+
+20
+00:01:06.555 --> 00:01:08.302
+Here’s a separate response demo.
+
+21
+00:01:08.337 --> 00:01:10.607
+I send a synthetic high-severity alert.
+
+22
+00:01:10.642 --> 00:01:14.119
+The lab temporarily restricts
+catalogue access for this session.
+
+23
+00:01:14.154 --> 00:01:16.317
+The normal probe returns 403,
+
+24
+00:01:16.352 --> 00:01:18.739
+and the receipt shows it returning to 200
+
+25
+00:01:18.774 --> 00:01:20.492
+after the restriction expires.
+
+26
+00:01:24.555 --> 00:01:26.752
+Decisions records policy outcomes.
+
+27
+00:01:26.787 --> 00:01:30.433
+Reviews and Feedback let an
+analyst document an assessment.
+
+28
+00:01:30.468 --> 00:01:34.917
+In RL guidance, the offline trainer
+is waiting for approved data.
+
+29
+00:01:34.952 --> 00:01:38.198
+The learned policy has no
+live enforcement authority.
+
+30
+00:01:43.555 --> 00:01:46.369
+Sensor Health shows whether
+the collectors are reporting.
+
+31
+00:01:46.404 --> 00:01:49.243
+Responses shows the fixed
+guard and its limits.
+
+32
+00:01:49.278 --> 00:01:52.138
+The audit trail keeps a
+record for later inspection.
+
+33
+00:01:54.555 --> 00:01:55.687
+IncidentCTRL.
+
+34
+00:01:55.722 --> 00:01:58.048
+See the signal. Verify the response.
+
